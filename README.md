@@ -2,6 +2,14 @@
 
 Interactive football passing analysis using Python, Streamlit and StatsBomb Open Data.
 
+## Live Application
+
+**[Launch Interactive App](https://football-passing-analysis.streamlit.app/)**
+
+Explore football passing data directly in your browser.
+
+Select a competition, season, match, team and player to visualize individual passing maps and collective passing networks.
+
 ## About the Project
 
 This project was developed as part of Module 2, "Data Sources and ETL Techniques in Sport", of my Master's Degree in Artificial Intelligence Applied to Sport.
