@@ -139,10 +139,6 @@ pass_connections = (
         .sort_values("pass_count", ascending=False)
 )
 
-st.subheader(f"Conexiones de pase del {selected_team}")
-
-st.dataframe(pass_connections, use_container_width=True)
-
 completed_team_passes = completed_team_passes[
     completed_team_passes["location"].notna()
 ].copy()
