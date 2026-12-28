@@ -248,7 +248,7 @@ network_connections["line_width"] = (
     / max_pass_count
 )
 
-st.subheader(f"Datos de la red de pases del {selected_team}")
+st.subheader(f"Datos de la red de pases {preposicion_equipo} {selected_team}")
 
 st.dataframe(
     network_connections,
@@ -312,7 +312,7 @@ for player_position in average_positions.itertuples():
     )
 
 network_ax.set_title(
-    f"Red de pases del {selected_team}\n{match}",
+    f"Red de pases {preposicion_equipo} {selected_team}\n{match}",
     fontsize=16,
     fontweight="bold",
     pad=20
