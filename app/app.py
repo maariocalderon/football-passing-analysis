@@ -10,6 +10,23 @@ st.title("⚽ Football Data Explore")
 competition = st.selectbox("Selecciona una competición:",
                            competitions["competition_name"].unique())
 
+national_team_competitions = {
+    "FIFA World Cup",
+    "FIFA U20 World Cup",
+    "Women's World Cup",
+    "UEFA Euro",
+    "UEFA Women's Euro",
+    "Copa America",
+    "CONCACAF Gold Cup",
+    "African Cup of Nations",
+    "AFC Asian Cup",
+    "UEFA Nations League"
+}
+
+es_seleccion = competition.strip() in national_team_competitions
+
+preposicion_equipo = "de" if es_seleccion else "del"
+
 competition_seasons = competitions[competitions["competition_name"] == competition]
 season = st.selectbox("Selecciona una temporada:", competition_seasons["season_name"].unique())
 
